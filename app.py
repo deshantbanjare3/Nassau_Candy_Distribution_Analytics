@@ -24,24 +24,32 @@ st.markdown("""
     div[data-testid="stMetric"] {
         background-color: #f8fafc !important;
         border: 1px solid #cbd5e1 !important;
-        padding: 14px 16px;
+        padding: 14px 12px;
         border-radius: 10px;
         box-shadow: 0 2px 4px rgba(0,0,0,0.08);
     }
     
-    /* KPI Label Text */
+    /* KPI Label Text - allow wrapping instead of ellipsis */
     div[data-testid="stMetric"] label,
     div[data-testid="stMetricLabel"] p {
-        font-size: 0.85rem !important;
+        font-size: 0.78rem !important;
         color: #475569 !important;
         font-weight: 600 !important;
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: unset !important;
+        line-height: 1.2 !important;
     }
     
-    /* KPI Main Value Text (Fixes white-on-white invisibility) */
+    /* KPI Main Value Text - responsive sizing to prevent truncation */
     div[data-testid="stMetricValue"],
     div[data-testid="stMetricValue"] > div {
         color: #0f172a !important;
         font-weight: 700 !important;
+        font-size: clamp(1.25rem, 1.55vw, 1.75rem) !important;
+        white-space: nowrap !important;
+        overflow: visible !important;
+        text-overflow: unset !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -192,7 +200,7 @@ monthly_portfolio["Monthly Margin (%)"] = (monthly_portfolio["Gross_Profit"] / m
 margin_volatility = monthly_portfolio["Monthly Margin (%)"].std()
 margin_volatility = 0.0 if pd.isna(margin_volatility) else margin_volatility
 
-k1, k2, k3, k4, k5 = st.columns(5)
+k1, k2, k3, k4, k5 = st.columns([1.35, 1.3, 0.95, 0.95, 1.05])
 k1.metric("Total Revenue (100% Share)", f"${total_sales:,.2f}")
 k2.metric("Total Gross Profit (100% Share)", f"${total_profit:,.2f}")
 k3.metric("Gross Margin (%)", f"{weighted_margin:.2f}%")
