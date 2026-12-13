@@ -3,7 +3,7 @@
 
 **Client / Organization:** Nassau Candy Distributor  
 **Program:** Unified Mentor — Data Analytics Internship Project  
-**Live Dashboard:** [Launch Streamlit Web App](https://nassaucandydistributionanalytics.streamlit.app/) • **Full Notebook:** [View Nassau_Candy_Distribution_EDA.md](Nassau_Candy_Distribution_EDA.md)
+**Live Dashboard:** [Launch Streamlit Web App](https://nassaucandydistributionanalytics.streamlit.app/) • **Full Notebook:** [View Nassau_Candy_Distribution_EDA.ipynb](Nassau_Candy_Distribution_EDA.ipynb)
 
 ---
 
