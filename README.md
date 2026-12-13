@@ -1,5 +1,5 @@
 # 🍬 Product Line Profitability & Margin Performance Analysis of Nassau Candy Distributor
-*Python • Streamlit • Plotly • Folium • Pandas Live App*
+*Python • Streamlit • Plotly • Folium • Pandas • Live App*
 
 **Client / Organization:** Nassau Candy Distributor  
 **Program:** Unified Mentor — Data Analytics Internship Project  
